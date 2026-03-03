@@ -1,0 +1,8 @@
+httpx[http2]
+pandas
+beautifulsoup4
+tabulate
+openpyxl
+tenacity
+tqdm
+

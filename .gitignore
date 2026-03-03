@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# OS / editor
+Thumbs.db
+.DS_Store
+
+# Outputs (generated)
+apify_actors_with_developers.csv
+apify_actors_with_developers.md
+apify_actors_with_developers.xlsx
+developer_profile_failures.csv
+~$*.xlsx
+
